@@ -1,0 +1,7 @@
+split,task,contrast,difference,ci95_low,ci95_high,wind_higher_resolved
+outer_north_america,North America,Spearman(Wind E) - Spearman(Shrink E),-0.06285275988447908,-0.3693857508204186,0.2875198307773664,False
+outer_east_asia,East Asia,Spearman(Wind E) - Spearman(Shrink E),0.7438547518812966,0.4942229301895776,0.9844605700682669,True
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,Spearman(Wind E) - Spearman(Shrink E),-0.05057135927135489,-0.30575414729909905,0.24132059800664418,False
+stress_leave_south,Leave-south,Spearman(Wind E) - Spearman(Shrink E),0.009656859609273774,-0.32639222797117534,0.3679161096256683,False
+stress_leave_tropics,Leave-tropics,Spearman(Wind E) - Spearman(Shrink E),0.16697432314048824,-0.1166633175009134,0.4373295206018716,False
+stress_leave_north_excluding_p2dev,Leave-north,Spearman(Wind E) - Spearman(Shrink E),0.39882302952641285,0.18491017724386508,0.5969707740224103,True

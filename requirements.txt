@@ -1,0 +1,23 @@
+# Two environments are used.
+#   Training and analysis: Python 3.9, TensorFlow 2.10.0, DeepXDE 1.14.0.
+#   Figure reproduction:    Python >=3.10 with a current Matplotlib.
+# The training pins are the versions the protocol was run with; DeepXDE 1.14.0
+# depends on the float64 default, the spherical geometry and the collocation
+# sampling of that release, so a newer DeepXDE may change the results.
+
+# --- training (Python 3.9) -------------------------------------------------
+tensorflow==2.10.0
+deepxde==1.14.0
+numpy==1.23.5
+scipy>=1.9,<1.12
+scikit-learn>=1.0,<1.4
+
+# --- tabular and preprocessing --------------------------------------------
+pandas>=1.5,<2.1
+netCDF4>=1.6
+requests>=2.28
+
+# --- figures ---------------------------------------------------------------
+matplotlib>=3.5
+geopandas>=0.12
+shapely>=2.0

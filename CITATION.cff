@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this code or these derived results, please cite the manuscript below."
+type: software
+title: "Wind-informed regularization for spatial prediction of Last Glacial Maximum dust deposition under geographical holdouts"
+abstract: >-
+  Code and derived result tables for an evaluation of a
+  spherical physics-informed neural network whose differential penalty uses
+  PMIP4-CMIP6 Last Glacial Maximum 850 hPa winds to predict dust deposition.
+  Six retrospective geographical holdouts are compared against matched controls
+  that separate the physical constraint from shrinkage toward the training mean.
+authors:
+  - family-names: Li
+    given-names: B.
+  - family-names: Zhang
+    given-names: C.
+  - family-names: Wang
+    given-names: T.
+  - family-names: Weng
+    given-names: Y.
+  - family-names: Yang
+    given-names: C.
+repository-code: "https://github.com/zchemperor/pinn_dust_repository"
+license: MIT
+version: 2.0.0
+date-released: 2026-12-10
+keywords:
+  - physics-informed neural network
+  - Last Glacial Maximum
+  - dust deposition
+  - PMIP4
+  - spatial holdout
+  - regularization
+preferred-citation:
+  type: article
+  title: "Evaluating wind-informed regularization for spatial prediction of Last Glacial Maximum dust deposition under geographical holdouts"
+  year: 2026
+  journal: "Earth Science Informatics"
+  status: submitted
+  authors:
+    - family-names: Li
+      given-names: B.
+    - family-names: Zhang
+      given-names: C.
+    - family-names: Wang
+      given-names: T.
+    - family-names: Weng
+      given-names: Y.
+    - family-names: Yang
+      given-names: C.

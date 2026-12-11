@@ -1,0 +1,25 @@
+# Model output that must not enter the repository.
+# The full run tree is tens of gigabytes; derived tables live in results/tables/.
+Data/processed_data/
+Data/trained_models/
+Data/model_results/**/runs/
+Data/model_results/**/p3_protocol/
+Data/model_results/**/p4_runs/
+Data/model_results/**/checkpoints/
+*.ckpt
+*.h5
+*.index
+*.meta
+*.data-00000-of-00001
+*.npz
+*.pkl
+
+# Python and editors
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.venv_*/
+.vscode/
+.DS_Store
+Thumbs.db

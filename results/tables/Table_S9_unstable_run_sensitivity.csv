@@ -1,0 +1,13 @@
+split,task,A,B,n_seeds_kept,dropped_seeds,S_delta_rmse_all_seeds,S_delta_rmse_kept_seeds,sign_unchanged
+outer_north_america,North America,Wind-PINN,No-PDE MLP,4,2026,-1.1423976408837748,-0.9862035550485133,True
+outer_north_america,North America,Wind-PINN,Diffusion-PINN,5,,-0.953164205092506,-0.953164205092506,True
+outer_east_asia,East Asia,Wind-PINN,No-PDE MLP,4,42,-0.7110426195523637,-0.7265700225972767,True
+outer_east_asia,East Asia,Wind-PINN,Diffusion-PINN,5,,-0.0523291637902511,-0.0523291637902511,True
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,Wind-PINN,No-PDE MLP,4,520,-0.8783330437804187,-0.790300910000869,True
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,Wind-PINN,Diffusion-PINN,5,,-0.1756293910217599,-0.1756293910217599,True
+stress_leave_south,Leave-south,Wind-PINN,No-PDE MLP,5,,0.08999355838496781,0.08999355838496781,True
+stress_leave_south,Leave-south,Wind-PINN,Diffusion-PINN,5,,0.5418006873884331,0.5418006873884331,True
+stress_leave_tropics,Leave-tropics,Wind-PINN,No-PDE MLP,4,2002,-0.33465176859985357,-0.4345650590322161,True
+stress_leave_tropics,Leave-tropics,Wind-PINN,Diffusion-PINN,5,,0.01780468000755886,0.01780468000755886,True
+stress_leave_north_excluding_p2dev,Leave-north,Wind-PINN,No-PDE MLP,3,520;2002,-0.6092436206376837,-0.7095489226841822,True
+stress_leave_north_excluding_p2dev,Leave-north,Wind-PINN,Diffusion-PINN,2,520;2002;2026,-0.5369949933822544,-0.5844076050289355,True

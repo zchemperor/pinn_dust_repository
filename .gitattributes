@@ -1,0 +1,6 @@
+# Keep line endings stable across platforms.
+* text=auto eol=lf
+*.eps binary
+*.pdf binary
+*.nc binary
+*.mat binary

@@ -1,0 +1,85 @@
+split,task,contrast,summary,delta_rmse,ci95_low,ci95_high,classification
+outer_north_america,North America,Wind - Shrink,E,0.028128576424096385,-0.003466602252091716,0.06914601496296664,unresolved
+outer_north_america,North America,Wind - Shrink,S,0.026478703720212104,-0.003896119025897854,0.06732704731860242,unresolved
+outer_north_america,North America,Shrink - No-PDE,E,-1.157681268371201,-1.7295327115473071,-0.5095010086978071,A_lower_error
+outer_north_america,North America,Shrink - No-PDE,S,-1.168876344603987,-1.7287888356877903,-0.5337977918740789,A_lower_error
+outer_north_america,North America,Shrink - Train mean,E,-0.0059188417395708015,-0.0524559841691797,0.03209473362203514,unresolved
+outer_north_america,North America,Shrink - Train mean,S,-0.0038342000995801317,-0.05043223636411513,0.03285408137332808,unresolved
+outer_north_america,North America,Wind - ZeroWindFixedD,E,-1.233632732722575,-1.5161962933169872,-0.9668050505821636,A_lower_error
+outer_north_america,North America,Wind - ZeroWindFixedD,S,-1.2354402985035162,-1.5171746784602393,-0.9685479131665694,A_lower_error
+outer_north_america,North America,ZeroWindFixedD - ZeroWind,E,0.2830081417132688,-0.00349278678357584,0.6804512715484848,unresolved
+outer_north_america,North America,ZeroWindFixedD - ZeroWind,S,0.28227609341101023,-0.003251781021994249,0.6796424963291073,unresolved
+outer_north_america,North America,"Wind - Shrink(lambda=0.1, 3 seeds)",E,0.09989598581560677,0.053611659600258495,0.15434469088769145,A_higher_error
+outer_north_america,North America,"Wind - Shrink(lambda=0.1, 3 seeds)",S,0.09595513558520141,0.051019818091849786,0.15188683082932294,A_higher_error
+outer_north_america,North America,"Wind - Shrink(lambda=1, 3 seeds)",E,0.14435583787594652,-0.022300456755106682,0.2761950186062923,unresolved
+outer_north_america,North America,"Wind - Shrink(lambda=1, 3 seeds)",S,0.13867871050579794,-0.022300456755106682,0.27572820464542674,unresolved
+outer_east_asia,East Asia,Wind - Shrink,E,-0.001272577265949204,-0.025385349717073378,0.022696479384578062,unresolved
+outer_east_asia,East Asia,Wind - Shrink,S,-0.0022085136713893005,-0.026450719757958062,0.02264150826984294,unresolved
+outer_east_asia,East Asia,Shrink - No-PDE,E,-0.6924373903095812,-0.91258938775432,-0.49521545659438915,A_lower_error
+outer_east_asia,East Asia,Shrink - No-PDE,S,-0.7088341058809744,-0.9205379780084397,-0.509903187942921,A_lower_error
+outer_east_asia,East Asia,Shrink - Train mean,E,0.008839039906583301,-0.006189246050764524,0.027308403229193073,unresolved
+outer_east_asia,East Asia,Shrink - Train mean,S,0.011103481992933983,-0.0049940844255514875,0.028907103943127434,unresolved
+outer_east_asia,East Asia,Wind - ZeroWindFixedD,E,-0.15407316223458567,-0.31127468505078587,-0.02388322119168902,A_lower_error
+outer_east_asia,East Asia,Wind - ZeroWindFixedD,S,-0.20379175978204989,-0.32445363042938197,-0.08735371427915789,A_lower_error
+outer_east_asia,East Asia,ZeroWindFixedD - ZeroWind,E,0.1592780968951707,0.016596548810011123,0.3183785322185592,A_higher_error
+outer_east_asia,East Asia,ZeroWindFixedD - ZeroWind,S,0.1514625959917988,0.0034181470070847606,0.3258071556668876,A_higher_error
+outer_east_asia,East Asia,"Wind - Shrink(lambda=0.1, 3 seeds)",E,-0.1660579993432436,-0.3269806436648009,-0.05388211262111104,A_lower_error
+outer_east_asia,East Asia,"Wind - Shrink(lambda=0.1, 3 seeds)",S,-0.19664066848491513,-0.33439433697840026,-0.05390741190034124,A_lower_error
+outer_east_asia,East Asia,"Wind - Shrink(lambda=1, 3 seeds)",E,-0.0859904656595506,-0.31355126332930966,0.03481272379941934,unresolved
+outer_east_asia,East Asia,"Wind - Shrink(lambda=1, 3 seeds)",S,-0.10006175526270789,-0.31355126332930944,0.03381448296690185,unresolved
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,Wind - Shrink,E,-0.0172394393659272,-0.08573395751660084,0.05035850934264985,unresolved
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,Wind - Shrink,S,-0.019384722360732298,-0.08888795011844434,0.05005074549877756,unresolved
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,Shrink - No-PDE,E,-0.7093171369257597,-1.2627704995332572,-0.2993170488175177,A_lower_error
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,Shrink - No-PDE,S,-0.8589483214196864,-1.3124375472708267,-0.4499160478921651,A_lower_error
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,Shrink - Train mean,E,-0.012427448348262482,-0.05078946506501113,0.028585596691350867,unresolved
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,Shrink - Train mean,S,-0.004497309433396435,-0.04423750283259104,0.033140844301108655,unresolved
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,Wind - ZeroWindFixedD,E,-0.01543575404878228,-0.2721000343120583,0.16103251616043757,unresolved
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,Wind - ZeroWindFixedD,S,-0.0684877973963598,-0.295251753122022,0.12299367126649888,unresolved
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,ZeroWindFixedD - ZeroWind,E,0.16908104340479502,-0.29716854895346684,0.3682158023502081,unresolved
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,ZeroWindFixedD - ZeroWind,S,-0.1071415936254001,-0.48434322148703046,0.23481369631426885,unresolved
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,"Wind - Shrink(lambda=0.1, 3 seeds)",E,-0.17841575514996033,-0.38151580554267067,-0.02049888760557816,A_lower_error
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,"Wind - Shrink(lambda=0.1, 3 seeds)",S,-0.21842499988935515,-0.39455878247266507,-0.025818587203679997,A_lower_error
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,"Wind - Shrink(lambda=1, 3 seeds)",E,-0.05777322180611788,-0.15743660965219075,0.02447357706766064,unresolved
+outer_tropical_atlantic_africa,Tropical Atlantic-Africa,"Wind - Shrink(lambda=1, 3 seeds)",S,-0.07206226810008698,-0.16347246904206333,0.01783052621529167,unresolved
+stress_leave_south,Leave-south,Wind - Shrink,E,-0.07423539204748608,-0.13220568105832498,-0.040448241071221226,A_lower_error
+stress_leave_south,Leave-south,Wind - Shrink,S,-0.07562037890850837,-0.1336798566419173,-0.041579235118147775,A_lower_error
+stress_leave_south,Leave-south,Shrink - No-PDE,E,0.48712850332564916,-0.0034626169107071,0.7159900905758209,unresolved
+stress_leave_south,Leave-south,Shrink - No-PDE,S,0.16561393729347618,-0.30920271703085594,0.5632074281366147,unresolved
+stress_leave_south,Leave-south,Shrink - Train mean,E,-0.04196596728011204,-0.11704442886938644,0.005791136948090255,unresolved
+stress_leave_south,Leave-south,Shrink - Train mean,S,-0.040280986156990606,-0.1150611081427777,0.006687991911991989,unresolved
+stress_leave_south,Leave-south,Wind - ZeroWindFixedD,E,0.5700865862110587,0.22063979794685953,0.8339520281314786,A_higher_error
+stress_leave_south,Leave-south,Wind - ZeroWindFixedD,S,0.5383777948320032,0.19091568753881755,0.8196255459222174,A_higher_error
+stress_leave_south,Leave-south,ZeroWindFixedD - ZeroWind,E,0.011745892538775116,-0.13555677999142982,0.1404631218469484,unresolved
+stress_leave_south,Leave-south,ZeroWindFixedD - ZeroWind,S,0.003422892556429913,-0.1482618335641357,0.15530301882705,unresolved
+stress_leave_south,Leave-south,"Wind - Shrink(lambda=0.1, 3 seeds)",E,-0.011654267770995208,-0.058441382721026745,0.02426412604081851,unresolved
+stress_leave_south,Leave-south,"Wind - Shrink(lambda=0.1, 3 seeds)",S,-0.020421651324267875,-0.06521747646567509,0.019358972494336536,unresolved
+stress_leave_south,Leave-south,"Wind - Shrink(lambda=1, 3 seeds)",E,-0.01571928377842635,-0.051873477349736755,0.010044514363389856,unresolved
+stress_leave_south,Leave-south,"Wind - Shrink(lambda=1, 3 seeds)",S,-0.017941433650299432,-0.053677247272043586,0.008809203895075808,unresolved
+stress_leave_tropics,Leave-tropics,Wind - Shrink,E,-0.07542963114021228,-0.11180699134431778,-0.041674713454820496,A_lower_error
+stress_leave_tropics,Leave-tropics,Wind - Shrink,S,-0.0798437041935891,-0.1150339000791897,-0.04505430002533869,A_lower_error
+stress_leave_tropics,Leave-tropics,Shrink - No-PDE,E,0.12484458495754958,-0.34382470424075406,0.3273779476042369,unresolved
+stress_leave_tropics,Leave-tropics,Shrink - No-PDE,S,-0.25480806440626447,-0.6246602960648292,0.08918859936635415,unresolved
+stress_leave_tropics,Leave-tropics,Shrink - Train mean,E,-0.02155930924963978,-0.07028378423162934,0.018229814929616513,unresolved
+stress_leave_tropics,Leave-tropics,Shrink - Train mean,S,-0.016031554758664024,-0.06560612852496621,0.022290980525958144,unresolved
+stress_leave_tropics,Leave-tropics,Wind - ZeroWindFixedD,E,0.26564789367013575,0.033237673088719076,0.40885860597302764,A_higher_error
+stress_leave_tropics,Leave-tropics,Wind - ZeroWindFixedD,S,0.15131756157799858,-0.05652187148781064,0.3345657961632749,unresolved
+stress_leave_tropics,Leave-tropics,ZeroWindFixedD - ZeroWind,E,0.03813334141744418,-0.36033357471730937,0.342658960837179,unresolved
+stress_leave_tropics,Leave-tropics,ZeroWindFixedD - ZeroWind,S,-0.13351288157043972,-0.42678571544706545,0.16997961008827692,unresolved
+stress_leave_tropics,Leave-tropics,"Wind - Shrink(lambda=0.1, 3 seeds)",E,-0.13969051320301373,-0.2818849645738818,-0.06552932630980314,A_lower_error
+stress_leave_tropics,Leave-tropics,"Wind - Shrink(lambda=0.1, 3 seeds)",S,-0.18513275067826296,-0.2970532897026826,-0.09008159782486663,A_lower_error
+stress_leave_tropics,Leave-tropics,"Wind - Shrink(lambda=1, 3 seeds)",E,-0.022651984171569106,-0.12131608582371307,0.04828738123484976,unresolved
+stress_leave_tropics,Leave-tropics,"Wind - Shrink(lambda=1, 3 seeds)",S,-0.043393724957813795,-0.1283578719455761,0.04277721460182153,unresolved
+stress_leave_north_excluding_p2dev,Leave-north,Wind - Shrink,E,-0.029715323769567314,-0.06452513119811867,0.0017769512137516387,unresolved
+stress_leave_north_excluding_p2dev,Leave-north,Wind - Shrink,S,-0.03174081992211786,-0.06606657740317767,0.00023373327447395777,unresolved
+stress_leave_north_excluding_p2dev,Leave-north,Shrink - No-PDE,E,-0.5610870139957793,-0.836526186544701,-0.3571543801607817,A_lower_error
+stress_leave_north_excluding_p2dev,Leave-north,Shrink - No-PDE,S,-0.5775028007155658,-0.8455350744357941,-0.3659639253280077,A_lower_error
+stress_leave_north_excluding_p2dev,Leave-north,Shrink - Train mean,E,0.03170965243804025,0.005182524003547001,0.06815304572440478,A_higher_error
+stress_leave_north_excluding_p2dev,Leave-north,Shrink - Train mean,S,0.034345481901710606,0.0069501271070197546,0.07017167245862355,A_higher_error
+stress_leave_north_excluding_p2dev,Leave-north,Wind - ZeroWindFixedD,E,-0.3116750971953637,-0.41459739326092715,-0.22126140960894755,A_lower_error
+stress_leave_north_excluding_p2dev,Leave-north,Wind - ZeroWindFixedD,S,-0.31944433129356176,-0.4199246887824155,-0.22918886783436282,A_lower_error
+stress_leave_north_excluding_p2dev,Leave-north,ZeroWindFixedD - ZeroWind,E,-0.22007293146253493,-0.3148783547186959,-0.13392500483879696,A_lower_error
+stress_leave_north_excluding_p2dev,Leave-north,ZeroWindFixedD - ZeroWind,S,-0.21755066208869267,-0.31097437717323523,-0.13252374765666042,A_lower_error
+stress_leave_north_excluding_p2dev,Leave-north,"Wind - Shrink(lambda=0.1, 3 seeds)",E,-0.039871712485327615,-0.17598859760739163,0.05890821527824495,unresolved
+stress_leave_north_excluding_p2dev,Leave-north,"Wind - Shrink(lambda=0.1, 3 seeds)",S,-0.053801107873767906,-0.17791151721954437,0.05652178034369078,unresolved
+stress_leave_north_excluding_p2dev,Leave-north,"Wind - Shrink(lambda=1, 3 seeds)",E,-0.04274472359423931,-0.06238831373009057,-0.026745955052174652,A_lower_error
+stress_leave_north_excluding_p2dev,Leave-north,"Wind - Shrink(lambda=1, 3 seeds)",S,-0.04638142366170617,-0.06481986380295439,-0.02853198288871975,A_lower_error

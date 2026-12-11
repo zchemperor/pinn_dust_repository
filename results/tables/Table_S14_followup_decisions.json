@@ -1,0 +1,73 @@
+{
+  "dry_run": false,
+  "lambda_star": 10.0,
+  "protocol_sha256": "337383c307cbde5d55db596989246c2f23bfab2a9a08cfcc1546a9600dcd0af9",
+  "bootstrap_draws": 20000,
+  "rng_seed": 20261204,
+  "focus_tasks": [
+    "outer_north_america",
+    "outer_east_asia",
+    "outer_tropical_atlantic_africa",
+    "stress_leave_north_excluding_p2dev"
+  ],
+  "decisions": {
+    "S": {
+      "verdict": "S1",
+      "focus_tasks_wind_better_both": 0,
+      "focus_tasks_wind_not_better_both": 4,
+      "per_task": {
+        "outer_east_asia": {
+          "E": "unresolved",
+          "S": "unresolved"
+        },
+        "outer_north_america": {
+          "E": "unresolved",
+          "S": "unresolved"
+        },
+        "outer_tropical_atlantic_africa": {
+          "E": "unresolved",
+          "S": "unresolved"
+        },
+        "stress_leave_north_excluding_p2dev": {
+          "E": "unresolved",
+          "S": "unresolved"
+        }
+      }
+    },
+    "D": {
+      "verdict": "D1",
+      "tasks_wind_better_both": 3,
+      "tasks_zero_better_either": 2,
+      "per_task": {
+        "outer_east_asia": {
+          "E": "A_lower_error",
+          "S": "A_lower_error"
+        },
+        "outer_north_america": {
+          "E": "A_lower_error",
+          "S": "A_lower_error"
+        },
+        "outer_tropical_atlantic_africa": {
+          "E": "unresolved",
+          "S": "unresolved"
+        },
+        "stress_leave_north_excluding_p2dev": {
+          "E": "A_lower_error",
+          "S": "A_lower_error"
+        },
+        "stress_leave_south": {
+          "E": "A_higher_error",
+          "S": "A_higher_error"
+        },
+        "stress_leave_tropics": {
+          "E": "A_higher_error",
+          "S": "unresolved"
+        }
+      }
+    },
+    "structure_supplement": {
+      "focus_tasks_wind_rho_higher_resolved": 2
+    }
+  },
+  "script_sha256": "0890c09b2cbf390215897f93ce0b1f138e325e383022e1ad0765bc7b58780627"
+}
